@@ -1,4 +1,4 @@
-##Book
+## Book
 	**US 01.01.01**
 		Rationale: This will enable users to store books and allow for efficient search of books.
 		StoryPoint: small task
@@ -23,9 +23,9 @@
 		Rationale: This will give the user more options on how to manage their books.
 		StoryPoint: small task
 		Risk: small
-##User Profile
-##Searching
-##Requesting
+## User Profile
+## Searching
+## Requesting
 	**US 04.01.01**
 		Rationale: add requestBook api in books class.
 		StoryPoint: small
@@ -42,9 +42,8 @@
 		Rationale: create list/recycler view of all incoming requests per book
 		StoryPoint: small
 		Risk: low
-##Accepting
-##Borrowing
-##Returning
-##Photographs
-##Location
-
+## Accepting
+## Borrowing
+## Returning
+## Photographs
+## Location
